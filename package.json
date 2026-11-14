@@ -1,7 +1,7 @@
 {
   "name": "dsh-h5-adapter",
-  "version": "0.11.18",
-  "description": "H5 shell adapter (<=1023px): single-pill composer with all native controls kept tappable, simplified top bar, slide-in drawer with scrim, edge-swipe open/close, back stack for drawer/dialogs and session history. Desktop untouched.",
+  "version": "0.12.1",
+  "description": "H5 shell adapter (<=1023px): single ⋯ bottom-sheet aggregating header actions + session operations + preset switch, single-pill composer, slide-in drawer with scrim, edge-swipe open/close, back stack for drawer/dialogs/sheet and session history. Desktop untouched.",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
@@ -17,12 +17,16 @@
       "inject": [
         "@deepseek-ai/dsh-client-runtime"
       ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
     }
   },
   "files": [
     "lib/index.js",
     "lib/client.js",
     "assets/",
-    "README.md"
+    "README.md",
+    "cordis.patch.yml"
   ]
 }
