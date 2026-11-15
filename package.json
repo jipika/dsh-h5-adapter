@@ -1,6 +1,6 @@
 {
   "name": "dsh-h5-adapter",
-  "version": "0.12.2",
+  "version": "0.12.3",
   "description": "H5 shell adapter (<=1023px): single ⋯ bottom-sheet aggregating header actions + session operations + preset switch, single-pill composer, slide-in drawer with scrim, edge-swipe open/close, back stack for drawer/dialogs/sheet and session history. Desktop untouched.",
   "license": "MIT",
   "type": "module",
