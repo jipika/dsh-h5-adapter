@@ -27,6 +27,12 @@
     "lib/client.js",
     "assets/",
     "README.md",
-    "cordis.patch.yml"
-  ]
+    "cordis.patch.yml",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-h5-adapter.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-h5-adapter#readme"
 }
